@@ -1,0 +1,9 @@
+Risk ID,Category,Description,Likelihood (1-5),Impact (1-5),Score,Mitigation,Owner,Status
+R001,Data,"Training data doesn't represent current production patterns",3,4,12,"Use last 12 months of data; validate with domain experts",Data Lead,Open
+R002,Infrastructure,"Inference latency exceeds SLA during peak hours",2,5,10,"Load test at 2x peak; provision auto-scaling",Platform Lead,Open
+R003,Team,"Key ML engineer leaves during migration",2,4,8,"Cross-train team; document architecture decisions",Engineering Manager,Open
+R004,Organizational,"Stakeholders lose patience during parallel run",3,3,9,"Weekly status reports; celebrate early wins",Project Sponsor,Open
+R005,Technical,"Model accuracy degrades on edge cases not in training data",4,3,12,"Define edge case taxonomy; add guardrails for low-confidence predictions",ML Lead,Open
+R006,Compliance,"AI decisions don't meet explainability requirements",2,5,10,"Implement SHAP/LIME explanations; review with legal",Compliance Officer,Open
+R007,Data,"Data pipeline breaks during high-volume periods",3,4,12,"Build retry logic; alert on pipeline lag >15min",Data Engineer,Open
+R008,Integration,"Downstream systems can't handle AI output format",2,3,6,"Document API contract; test with all consumers",Integration Lead,Open
